@@ -43,9 +43,10 @@
     "test:coverage": "stencil test --spec --coverage",
     "test.watch": "stencil test --spec --e2e --watchAll",
     "generate": "stencil generate",
-    "format": "prettier --write 'src/**/*.{ts,tsx,js,css,html,json}'",
-    "lint": "eslint \"{src,e2e}/**/*.{ts,tsx}\"",
-    "lint:fix": "npm run lint -- --fix",
+    "format": "oxfmt 'src/**/*.{ts,tsx,js,css,html,json}' 'e2e/**/*.ts'",
+    "format:check": "npm run format -- --check",
+    "lint": "oxlint src e2e && npm run format:check",
+    "lint:fix": "oxlint --fix src e2e && npm run format",
     "prepublishOnly": "cp package.json package.json.bak && node prepublish.js",
     "postpublish": "mv package.json.bak package.json"
   },
@@ -60,6 +61,7 @@
     "resize-observer-polyfill": "^1.5.1"
   },
   "devDependencies": {
+    "@cloudflare/oxlint-config": "0.4.0",
     "@cloudflare/realtimekit": "^2.2.1-staging.2",
     "@rollup/plugin-commonjs": "^28.0.2",
     "@rollup/plugin-node-resolve": "^16.0.0",
@@ -77,17 +79,17 @@
     "@types/lodash-es": "^4.17.6",
     "@types/node": "^16.18.11",
     "autoprefixer": "^10.4.7",
-    "eslint": "^8.57.1",
-    "eslint-config-prettier": "^8.5.0",
-    "eslint-plugin-prettier": "^4.0.0",
+    "eslint-plugin-react": "^7.37.5",
     "hls.js": "^1.5.17",
     "jest": "^29.7.0",
     "jest-cli": "^29.7.0",
+    "oxlint": "1.99.0",
     "puppeteer": "24.9.0",
     "rollup": "^4.32.1",
     "rollup-plugin-node-polyfills": "^0.2.1",
     "rollup-plugin-visualizer": "^5.14.0",
-    "tailwindcss": "3.1.0"
+    "tailwindcss": "3.1.0",
+    "tsrs": "7.1.0"
   },
   "license": "UNLICENSED",
   "repository": {

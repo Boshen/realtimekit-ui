@@ -82,14 +82,14 @@ realtimekit-ui/
 
 **Commits:** Conventional Commits enforced by commitlint + Commitizen. `feat:` bumps MINOR, `fix:` bumps PATCH. Pre-commit hook auto-runs `lint:fix`.
 
-**Code style:** `singleQuote: true`, `printWidth: 100`, `tabWidth: 2`, `trailingComma: 'es5'`. Tailwind class order auto-sorted by Prettier.
+**Code style:** `singleQuote: true`, `printWidth: 100`, `tabWidth: 2`, `trailingComma: 'es5'`. Tailwind class order auto-sorted by Oxfmt (`.oxfmtrc.json`).
 
 ## ANTI-PATTERNS (THIS PROJECT)
 
 - **Never** emit `rtkStatesUpdate` from child components — only `rtk-meeting` does this.
 - **Never** omit `@SyncWithStore()` on standard store props (`meeting`, `config`, `iconPack`, `t`, `states`, `overrides`) in new components.
 - **Never** add `addListener` without a matching `removeListener` in `disconnectedCallback` — causes memory leaks.
-- **Never** use `.bind()` in JSX props — `react/jsx-no-bind` forbids it; store bound handlers as arrow-function class fields.
+- **Never** use `.bind()` in JSX props — `react-js/jsx-no-bind` forbids it; store bound handlers as arrow-function class fields.
 - **Never** add `console.log` to component code without `/* eslint-disable no-console */` guards.
 - **Never** export `const enum` without `// eslint-disable-next-line @stencil-community/ban-exported-const-enums`.
 - **Never** target `main` in PRs — always `staging` first.
@@ -110,7 +110,7 @@ npm install               # Install all workspaces
 npm run dev               # Dev server (core package only)
 npm run build             # Build all packages
 npm test                  # Stencil spec + e2e tests
-npm run lint              # Lint all packages
-npm run lint:fix          # Lint + auto-fix
+npm run lint              # Lint and check formatting (Oxlint, Oxfmt)
+npm run lint:fix          # Lint + auto-fix + format
 npm run docs:generate     # Generate TypeDoc API reference markdown
 ```
