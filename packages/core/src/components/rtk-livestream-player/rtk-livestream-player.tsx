@@ -396,8 +396,7 @@ export class RtkLivestreamPlayer {
     let errorMessageKey = 'livestream.error.unknown';
     try {
       this.meeting.__internals__.logger.info(
-        `rtk-livestream-player:: About to initialise HLS. VideoRef? ${!!this
-          .videoRef} playbackUrl: ${this.playbackUrl}`
+        `rtk-livestream-player:: About to initialise HLS. VideoRef? ${!!this.videoRef} playbackUrl: ${this.playbackUrl}`
       );
       // hls.js is downloaded here, when a livestream starts to play. It is not in the bundle.
       const Hls = await this.loadHls().catch((hlsLoadError) => {

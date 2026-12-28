@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html dir="ltr" lang="en">
   <head>
     <meta charset="utf-8" />
@@ -83,7 +83,9 @@
           margin: 0;
           padding: 1.5rem;
           border-radius: 0.5rem;
-          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(246, 130, 31, 0.1);
+          box-shadow:
+            0 10px 25px rgba(0, 0, 0, 0.3),
+            0 0 0 1px rgba(246, 130, 31, 0.1);
         }
       }
 
@@ -409,12 +411,10 @@
             }
           },
           async addAddonsInConfig(meeting) {
-            const RealtimeKitVideoBackground = await import(
-              'https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-ui-addons@latest/dist/video-background.js'
-            );
-            const { registerAddons } = await import(
-              'https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-ui@latest/dist/esm/index.js'
-            );
+            const RealtimeKitVideoBackground =
+              await import('https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-ui-addons@latest/dist/video-background.js');
+            const { registerAddons } =
+              await import('https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-ui@latest/dist/esm/index.js');
 
             const videoBackground = await RealtimeKitVideoBackground.default.init({
               modes: ['blur', 'virtual'],
@@ -524,9 +524,8 @@
                   state.desired !== Boolean(state.instance)
                 ) {
                   if (state.desired) {
-                    const { RealtimeKitNoiseCancellation } = await import(
-                      'https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-noise-cancellation@0.1.0/dist/index.js'
-                    );
+                    const { RealtimeKitNoiseCancellation } =
+                      await import('https://cdn.jsdelivr.net/npm/@cloudflare/realtimekit-noise-cancellation@0.1.0/dist/index.js');
                     if (!state.desired || state.controller.signal.aborted) continue;
                     state.instance = await RealtimeKitNoiseCancellation.init({
                       meeting: state.meeting,

@@ -39,7 +39,7 @@
   }
 
   :host([size='sm']) #sync-button {
-    @apply h-10  w-16 flex-row;
+    @apply h-10 w-16 flex-row;
   }
 }
 

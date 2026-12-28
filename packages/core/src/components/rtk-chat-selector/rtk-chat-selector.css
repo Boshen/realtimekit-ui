@@ -43,7 +43,7 @@
 }
 
 .public-chat-group-label {
-  @apply border-background-600 border-x-none border-y-none flex cursor-pointer flex-row items-center justify-start gap-2  border-b-[1px] border-solid py-4 px-2;
+  @apply border-background-600 border-x-none border-y-none flex cursor-pointer flex-row items-center justify-start gap-2 border-b-[1px] border-solid py-4 px-2;
 }
 
 .public-chat-icon {

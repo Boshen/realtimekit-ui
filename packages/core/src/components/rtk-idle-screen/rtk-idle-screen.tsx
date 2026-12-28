@@ -90,8 +90,8 @@ export class RtkIdleScreen {
     const errorText = errorMessage
       ? errorMessage
       : this.connectionState === 'failed'
-      ? this.t('network.lost_extended')
-      : this.t('network.lost');
+        ? this.t('network.lost_extended')
+        : this.t('network.lost');
 
     return (
       <Host>

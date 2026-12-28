@@ -22,5 +22,5 @@
 }
 
 .empty-polls {
-  @apply flex justify-center items-center w-full h-full;
+  @apply flex h-full w-full items-center justify-center;
 }

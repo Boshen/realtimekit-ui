@@ -6,7 +6,7 @@ import { RtkMenu } from '../rtk-menu/rtk-menu';
 import { RtkMicToggle } from './rtk-mic-toggle';
 
 const device = (kind: MediaDeviceKind, deviceId: string, label: string) =>
-  ({ kind, deviceId, label, groupId: '' } as MediaDeviceInfo);
+  ({ kind, deviceId, label, groupId: '' }) as MediaDeviceInfo;
 
 function createMeeting({
   inputs = [],

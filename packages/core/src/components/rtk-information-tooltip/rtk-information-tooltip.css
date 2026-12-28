@@ -13,7 +13,7 @@
 }
 
 .tooltip {
-  @apply text-text-600 bg-background-700 absolute ml-2  !hidden rounded-md p-2 font-normal;
+  @apply text-text-600 bg-background-700 absolute ml-2 !hidden rounded-md p-2 font-normal;
   @apply min-w-60 z-50 flex flex-col shadow-md;
   left: 14px;
 }

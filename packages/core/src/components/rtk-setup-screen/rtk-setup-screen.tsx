@@ -155,8 +155,8 @@ export class RtkSetupScreen {
     const errorText = this.joinError
       ? this.joinError
       : this.connectionState === 'failed'
-      ? this.t('network.lost_extended')
-      : this.t('network.lost');
+        ? this.t('network.lost_extended')
+        : this.t('network.lost');
 
     const disabled =
       this.displayName?.trim() === '' || this.connectionState !== 'connected' || this.isJoining;

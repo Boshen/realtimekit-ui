@@ -56,7 +56,7 @@ label {
   }
 
   .section[part='tile-preview'] {
-    @apply ml-2  mr-2 max-h-[90%] max-w-[40%] flex-shrink;
+    @apply ml-2 mr-2 max-h-[90%] max-w-[40%] flex-shrink;
   }
 
   .section[part='video-settings'] {

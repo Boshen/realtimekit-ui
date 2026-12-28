@@ -11,7 +11,7 @@ import { RtkSwitch } from '../rtk-switch/rtk-switch';
 import { RtkCameraToggle } from './rtk-camera-toggle';
 
 const device = (kind: MediaDeviceKind, deviceId: string, label: string) =>
-  ({ kind, deviceId, label, groupId: '' } as MediaDeviceInfo);
+  ({ kind, deviceId, label, groupId: '' }) as MediaDeviceInfo;
 
 function createMeeting({
   devices = [],

@@ -127,10 +127,10 @@ export class RtkPinnedMessageSelector {
         message.type === 'text'
           ? (message.message || '').replace(/\s+/g, ' ').trim()
           : message.type === 'file'
-          ? 'File Attachment'
-          : message.type === 'image'
-          ? 'Image Attachment'
-          : '';
+            ? 'File Attachment'
+            : message.type === 'image'
+              ? 'Image Attachment'
+              : '';
 
       return (
         <div

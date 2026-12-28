@@ -5,17 +5,17 @@
 }
 
 .inline .rtk-select {
-  @apply py-1 px-1.5 pr-8 w-full mt-1 text-text-md;
+  @apply text-text-md mt-1 w-full py-1 px-1.5 pr-8;
 }
 
 .row {
-  @apply flex items-center justify-between gap-3 w-full;
+  @apply flex w-full items-center justify-between gap-3;
 }
 
 .group {
   @apply my-2;
 
-  &>* {
+  & > * {
     @apply mb-2 last:mb-0;
   }
 
@@ -27,13 +27,13 @@
 .inline.group {
   @apply mt-0 mb-0.5;
 
-  &>* {
+  & > * {
     @apply mb-0;
   }
 }
 
 label {
-  @apply text-text-md select-none flex gap-1 items-center;
+  @apply text-text-md flex select-none items-center gap-1;
 }
 
 .inline .container {

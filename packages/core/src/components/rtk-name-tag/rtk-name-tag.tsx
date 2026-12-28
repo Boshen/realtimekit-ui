@@ -57,8 +57,8 @@ export class RtkNameTag {
         ? `${shorten(name, this.length - 3)} (${this.t('you')})`
         : shorten(name, this.length)
       : isSelf
-      ? `${this.t('screen')} - ${shorten(name, this.length - 3)} (${this.t('you')})`
-      : `${this.t('screen')} - ${shorten(name, this.length)}`;
+        ? `${this.t('screen')} - ${shorten(name, this.length - 3)} (${this.t('you')})`
+        : `${this.t('screen')} - ${shorten(name, this.length)}`;
   }
 
   render() {

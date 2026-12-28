@@ -111,8 +111,7 @@ module.exports = ({ colors }) => ({
     600: 'rgb(var(--rtk-colors-text-600, 255 255 255 / 0.52))',
   },
   'text-on-brand': {
-    DEFAULT:
-      'rgb(var(--rtk-colors-text-on-brand-1000, var(--rtk-colors-text-1000, 255 255 255)))',
+    DEFAULT: 'rgb(var(--rtk-colors-text-on-brand-1000, var(--rtk-colors-text-1000, 255 255 255)))',
     1000: 'rgb(var(--rtk-colors-text-on-brand-1000, var(--rtk-colors-text-1000, 255 255 255)))',
     900: 'rgb(var(--rtk-colors-text-on-brand-900, var(--rtk-colors-text-900, 255 255 255 / 0.88)))',
     800: 'rgb(var(--rtk-colors-text-on-brand-800, var(--rtk-colors-text-800, 255 255 255 / 0.76)))',

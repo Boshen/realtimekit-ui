@@ -4,7 +4,8 @@
   @apply flex w-full flex-col;
 }
 
-select {}
+select {
+}
 
 audio {
   @apply invisible;
@@ -13,7 +14,7 @@ audio {
 .group {
   @apply my-2;
 
-  &>* {
+  & > * {
     @apply mb-2 last:mb-0;
   }
 

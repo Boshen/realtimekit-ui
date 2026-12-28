@@ -29,7 +29,9 @@ video {
   border: 2px solid theme('colors.background.600');
   --validation-color: theme('colors.brand.500');
   --rtk-screenshare-view-progress: var(--validation-progress);
-  transition: --rtk-screenshare-view-progress 0.5s linear, border-color 0.5s linear;
+  transition:
+    --rtk-screenshare-view-progress 0.5s linear,
+    border-color 0.5s linear;
 
   &.none-active {
     border-color: theme('colors.danger');
@@ -53,9 +55,13 @@ video {
       var(--validation-color) var(--rtk-screenshare-view-progress),
       transparent 0
     );
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
-    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
     mask-composite: exclude;
   }
 }

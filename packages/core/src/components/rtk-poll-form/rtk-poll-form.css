@@ -15,7 +15,7 @@ input {
 
 .create-poll textarea {
   @apply flex rounded-sm p-2 font-sans;
-  @apply border-none  font-medium outline-none;
+  @apply border-none font-medium outline-none;
   @apply bg-background-900 text-text-700 my-3 resize-y;
 }
 
@@ -29,7 +29,7 @@ input {
 }
 
 .option input {
-  @apply w-full rounded-sm  p-2;
+  @apply w-full rounded-sm p-2;
   @apply border-none outline-none;
   @apply bg-background-900 text-text-700;
 }

@@ -75,10 +75,10 @@ header h3 {
   @apply text-text-sm bg-brand-500 text-text-700 rounded-full;
 }
 
-.tab-participant-count-badge:not(.selected-tab){
+.tab-participant-count-badge:not(.selected-tab) {
   @apply bg-background-600;
 }
 
-.tab-participant-count-badge.requests-pending{
+.tab-participant-count-badge.requests-pending {
   background-color: rgba(var(--rtk-colors-danger));
 }

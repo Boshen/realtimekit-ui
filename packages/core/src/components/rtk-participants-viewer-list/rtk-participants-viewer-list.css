@@ -1,12 +1,12 @@
 @import '../../styles/reset.css';
 
 :host {
-  @apply flex w-full flex-col h-full;
+  @apply flex h-full w-full flex-col;
   @apply text-text-md;
 }
 
 .list {
-  @apply mb-4 flex flex-col h-full;
+  @apply mb-4 flex h-full flex-col;
 }
 
 h3,
