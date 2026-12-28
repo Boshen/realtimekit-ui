@@ -15,7 +15,7 @@ import clone from './clone';
  * @returns New extended UI Config object
  */
 export const extendConfig = (config: UIConfig, baseConfig: UIConfig = createDefaultConfig()) => {
-  let newConfig = Object.assign({}, baseConfig);
+  const newConfig = Object.assign({}, baseConfig);
 
   deepMerge(newConfig, config);
 
@@ -48,7 +48,7 @@ export const generateConfig = (
 
   let logo: string;
 
-  let meetingElements = ['rtk-stage'];
+  const meetingElements = ['rtk-stage'];
 
   let headerChildren = {},
     controlBarChildren = {};
@@ -163,7 +163,7 @@ export const generateConfig = (
         'rtk-mic-toggle',
         'rtk-camera-toggle',
         'rtk-stage-toggle',
-        ...[hasMobileDrawer && 'rtk-more-toggle'],
+        hasMobileDrawer && 'rtk-more-toggle',
         'rtk-leave-button',
       ],
     };
@@ -174,7 +174,7 @@ export const generateConfig = (
 
     const { elements } = oldConfig.header;
 
-    let leftElements = ['rtk-recording-indicator', 'rtk-livestream-indicator'],
+    const leftElements = ['rtk-recording-indicator', 'rtk-livestream-indicator'],
       centerElements = [],
       rightElements = [];
 

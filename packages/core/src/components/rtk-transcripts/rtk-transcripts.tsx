@@ -107,7 +107,7 @@ export class RtkTranscripts {
       return [t];
     }
 
-    let lastElement = acc[acc.length - 1];
+    const lastElement = acc[acc.length - 1];
 
     if (lastElement.peerId !== t.peerId) {
       return acc.concat(t);

@@ -307,7 +307,7 @@ export class RtkParticipant {
             {(showMenu ||
               lenChildren({
                 element: 'rtk-participant',
-                defaults: defaults,
+                defaults,
                 childProps: {
                   participant: this.participant,
                 },

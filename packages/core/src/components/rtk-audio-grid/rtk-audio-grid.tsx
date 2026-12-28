@@ -113,7 +113,7 @@ export class RtkAudioGrid {
       activeParticipants = [...activeParticipants, this.meeting.self];
     }
 
-    let onStageParticipants: Peer[] = this.meeting.participants.joined
+    const onStageParticipants: Peer[] = this.meeting.participants.joined
       .toArray()
       .filter((p) => !activeParticipants.some((a) => a.id === p.id));
 

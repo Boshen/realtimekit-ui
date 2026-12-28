@@ -116,7 +116,7 @@ export class RtkPinnedMessageSelector {
         direction: reversed ? 'before' : 'after',
       });
       return messages;
-    } catch (err) {
+    } catch {
       return [];
     }
   };

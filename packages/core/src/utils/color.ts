@@ -74,12 +74,13 @@ export const hslToRgb = (h: number, s: number, l: number): RGB => {
  * @returns {Array}           The HSL representation
  */
 export const rgbToHsl = (r: number, g: number, b: number): HSL => {
-  (r /= 255), (g /= 255), (b /= 255);
+  r /= 255;
+  g /= 255;
+  b /= 255;
   const max = Math.max(r, g, b),
     min = Math.min(r, g, b);
-  let h,
-    s,
-    l = (max + min) / 2;
+  const l = (max + min) / 2;
+  let h, s;
 
   if (max == min) {
     h = s = 0; // achromatic
@@ -144,7 +145,7 @@ export const generateShades = (
     weight = 0.3;
   }
 
-  const basePosition = reducer.findIndex((val) => val === 0);
+  const basePosition = reducer.indexOf(0);
 
   if (basePosition === -1) {
     throw new Error('Invalid reducer provided, it must contain atleast one zero');

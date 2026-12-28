@@ -144,7 +144,7 @@ export class RtkAudioVisualizer {
       // if dBs is -Inifnity, set vol to 0
       let audioVol = Math.round(10 ** (dBs / 115) * 10);
       if (audioVol < 3) audioVol = 0;
-      let volume = Math.round((prevVolume * 2 + audioVol) / 3);
+      const volume = Math.round((prevVolume * 2 + audioVol) / 3);
 
       if (prevVolume !== volume) {
         this.volume = volume;

@@ -1,6 +1,6 @@
 import { h } from '@stencil/core';
 import { newSpecPage } from '@stencil/core/testing';
-import { EventEmitter } from 'events';
+import { EventEmitter } from 'node:events';
 import { RtkControlbarButton } from '../rtk-controlbar-button/rtk-controlbar-button';
 import { RtkMenu } from '../rtk-menu/rtk-menu';
 import { RtkMicToggle } from './rtk-mic-toggle';

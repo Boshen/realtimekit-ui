@@ -236,9 +236,9 @@ export class RtkCameraToggle {
     let tooltipLabel = '';
     let label = '';
     let icon = '';
-    let classList = {};
-    let hasError = this.hasPermissionError();
-    let couldNotStart = this.cameraPermission === 'COULD_NOT_START';
+    const classList = {};
+    const hasError = this.hasPermissionError();
+    const couldNotStart = this.cameraPermission === 'COULD_NOT_START';
 
     if (this.videoEnabled && !hasError) {
       label = this.t('video_on');

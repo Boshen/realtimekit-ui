@@ -118,7 +118,7 @@ export class RtkDebuggerSystem {
   @Watch('meeting')
   async meetingChanged(meeting: Meeting) {
     if (!meeting) return;
-    if (typeof (navigator as any).getBattery !== 'undefined') {
+    if ((navigator as any).getBattery !== undefined) {
       this.battery = await (navigator as any).getBattery();
       this.battery.addEventListener('levelchange', this.batteryUpdateListener);
       this.battery.addEventListener('chargingchange', this.batteryUpdateListener);

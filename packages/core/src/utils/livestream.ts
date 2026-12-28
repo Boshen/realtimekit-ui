@@ -103,7 +103,7 @@ export function getLivestreamViewerAllowedQualityLevels({
   autoLevelChangeAllowed: boolean;
   levels: Level[];
 } {
-  let allowedQualities = meeting.self.config.livestreamViewerQualities || [];
+  const allowedQualities = meeting.self.config.livestreamViewerQualities || [];
 
   if (!allowedQualities.length) {
     return { autoLevelChangeAllowed: true, levels: hlsLevels };

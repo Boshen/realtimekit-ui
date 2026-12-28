@@ -160,7 +160,7 @@ export class RtkLivestreamPlayer {
     }
 
     const parts = url.split('/');
-    const manifestIndex = parts.findIndex((part) => part === 'manifest');
+    const manifestIndex = parts.indexOf('manifest');
     const streamId = parts[manifestIndex - 1];
     this.livestreamId = streamId;
     await this.conditionallyStartLivestreamViewer();

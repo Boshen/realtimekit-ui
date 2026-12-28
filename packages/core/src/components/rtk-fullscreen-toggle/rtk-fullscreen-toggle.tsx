@@ -68,7 +68,7 @@ export class RtkFullscreenToggle {
   };
 
   private toggleFullScreen = () => {
-    let fullScreenElement = this.targetElement || document.querySelector('rtk-meeting');
+    const fullScreenElement = this.targetElement || document.querySelector('rtk-meeting');
     if (!fullScreenElement) return;
 
     if (!this.fullScreenActive) {

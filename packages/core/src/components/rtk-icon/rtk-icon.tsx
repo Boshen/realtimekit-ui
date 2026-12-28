@@ -4,7 +4,7 @@ import { Size } from '../../exports';
 const parseIcon = (icon: string) => {
   try {
     return JSON.parse(icon);
-  } catch (e) {
+  } catch {
     return icon;
   }
 };

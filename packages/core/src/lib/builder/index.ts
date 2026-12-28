@@ -71,7 +71,7 @@ export class UIElemEditor {
     } else if (
       'remove' in this.elem &&
       Array.isArray(this.elem.remove) &&
-      this.elem.remove.find(getFinder(el))
+      this.elem.remove.some(getFinder(el))
     ) {
       this.elem.remove = this.elem.remove.filter(getFilter(el));
     } else {
@@ -99,7 +99,7 @@ export class UIElemEditor {
     } else if (
       'add' in this.elem &&
       Array.isArray(this.elem.add) &&
-      this.elem.add.find((e) => e === el)
+      this.elem.add.some((e) => e === el)
     ) {
       this.elem.add = this.elem.add.filter(getFilter(el));
     } else {

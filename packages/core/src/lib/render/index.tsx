@@ -67,13 +67,12 @@ export const lenChildren = ({ element, defaults, props = {}, elementProps = {} }
   const { config, size, states } = defaults;
 
   let Tag,
-    configProps = {},
-    configChildren = [];
+    configProps = {};
 
   if (Array.isArray(element)) {
     // get props if element is passed in array form:
     // ['rtk-participant-tile', { variant: 'gradient' }]
-    [Tag, configProps, ...configChildren] = element;
+    [Tag, configProps] = element;
   } else {
     Tag = element;
   }

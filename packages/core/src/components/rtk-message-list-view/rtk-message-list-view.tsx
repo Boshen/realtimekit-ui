@@ -161,7 +161,7 @@ export class RtkMessageListView {
     let itemSize = 0;
     for (let index = start; index < end; index++) {
       itemSize = this.sizes.get(this.messages[index].id);
-      total = total + (!!itemSize ? itemSize : this.getEstimatedItemSize());
+      total = total + (itemSize ? itemSize : this.getEstimatedItemSize());
     }
     return total;
   };

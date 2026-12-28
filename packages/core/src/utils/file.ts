@@ -27,7 +27,7 @@ export const getFileName = (link: string, fallback: string = 'file') => {
     const url = new URL(link);
     const name = url.pathname.split('/').pop();
     return name !== '/' ? name : fallback;
-  } catch (_) {
+  } catch {
     return fallback;
   }
 };
@@ -42,7 +42,7 @@ export const downloadFile = async (
   options?: { name?: string; fallbackName?: string }
 ) => {
   link = sanitizeLink(link);
-  let name = options?.name;
+  const name = options?.name;
 
   const res = await fetch(link);
 

@@ -123,7 +123,7 @@ export class RtkChatMessagesUiPaginated {
           userId: this.privateChatRecipient.userId,
         });
         return messages;
-      } catch (err) {
+      } catch {
         return [];
       }
     }
@@ -134,7 +134,7 @@ export class RtkChatMessagesUiPaginated {
         direction: reversed ? 'before' : 'after',
       });
       return messages;
-    } catch (err) {
+    } catch {
       return [];
     }
   };

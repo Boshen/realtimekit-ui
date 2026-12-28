@@ -72,7 +72,7 @@ export class RtkBreakoutRoomParticipants {
     if (selected && !this.selectedParticipantIds.includes(id)) {
       selectedParticipants = [...this.selectedParticipantIds, id];
     } else {
-      selectedParticipants = [...this.selectedParticipantIds.filter((x) => x !== id)];
+      selectedParticipants = this.selectedParticipantIds.filter((x) => x !== id);
     }
     this.onSelectedParticipantsUpdate.emit(selectedParticipants);
   }

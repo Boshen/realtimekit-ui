@@ -105,7 +105,7 @@ export class RtkDebugger {
 
     const tab = this.getActiveTab();
 
-    const showSystemsTab = typeof (navigator as any).getBattery !== 'undefined';
+    const showSystemsTab = (navigator as any).getBattery !== undefined;
 
     return (
       <Host>

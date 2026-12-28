@@ -1,6 +1,6 @@
 import { h } from '@stencil/core';
 import { newSpecPage } from '@stencil/core/testing';
-import { EventEmitter } from 'events';
+import { EventEmitter } from 'node:events';
 import { defaultIconPack } from '../../lib/icons';
 import gracefulStorage from '../../utils/graceful-storage';
 import { getPreference } from '../../utils/user-prefs';

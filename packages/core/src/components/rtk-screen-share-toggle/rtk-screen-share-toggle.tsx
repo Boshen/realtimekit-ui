@@ -10,7 +10,7 @@ import { StageStatus } from '@cloudflare/realtimekit';
 const deviceCanScreenShare = () => {
   return (
     typeof navigator !== 'undefined' &&
-    typeof navigator.mediaDevices !== 'undefined' &&
+    navigator.mediaDevices !== undefined &&
     'getDisplayMedia' in navigator.mediaDevices
   );
 };
@@ -282,7 +282,7 @@ export class RtkScreenShareToggle {
     let tooltipLabel = '';
     let label = '';
     let icon = '';
-    let classList = {};
+    const classList = {};
     const hasError = this.hasPermissionError() && !this.screenShareEnabled;
     const limitReached = this.reachedMaxScreenShares() && !this.screenShareEnabled;
     const couldNotStart = this.shareScreenPermission === 'COULD_NOT_START';

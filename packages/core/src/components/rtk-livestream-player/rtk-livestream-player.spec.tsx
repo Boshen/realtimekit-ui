@@ -1,4 +1,4 @@
-import { EventEmitter } from 'events';
+import { EventEmitter } from 'node:events';
 import { Meeting } from '../../types/rtk-client';
 
 const PLAYBACK_URL = 'https://livestream.example.com/stream-1/manifest/video.m3u8';

@@ -68,7 +68,7 @@ export class RtkPoll {
       };
       return;
     }
-    if (this.options.filter((op) => op.trim() === '').length > 0) {
+    if (this.options.some((op) => op.trim() === '')) {
       this.error = {
         code: 1,
         message: this.t('polls.errors.empty_option'),

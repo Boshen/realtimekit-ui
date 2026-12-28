@@ -2,7 +2,7 @@ import { createStore, ObservableMap } from '@stencil/store';
 import { Meeting, RealtimeKitClient } from '../../types/rtk-client';
 import { useLanguage, type RtkI18n } from '../../lib/lang';
 import { defaultIconPack, type IconPack } from '../../lib/icons';
-import { type States } from '../../types/props';
+import type { States } from '../../types/props';
 import { getUserPreferences } from '../user-prefs';
 import { createDefaultConfig } from '../../lib/default-ui-config';
 import type { UIConfig } from '../../types/ui-config';
@@ -89,7 +89,7 @@ export function createPeerStore({
   overrides?: Overrides;
 }): RtkUiStoreExtended {
   const store = createStore<RtkUiStore>({
-    meeting: meeting,
+    meeting,
     t,
     iconPack,
     states: getInitialStates(meeting.self.peerId),
@@ -98,7 +98,7 @@ export function createPeerStore({
     storeType: 'peer',
     // Use provider id's numeric portion as store id for easier debugging
     storeId: 'store-' + providerId.replace('provider-', ''),
-    overrides: overrides,
+    overrides,
   });
 
   const peerElementsMap = new Map<string, any[]>();

@@ -1,6 +1,5 @@
 import { Meeting } from '../types/rtk-client';
-import { ConnectedMeetingParticipant } from '../types/props';
-import { ConnectedMeetingState } from '../types/props';
+import { ConnectedMeetingParticipant, ConnectedMeetingState } from '../types/props';
 import {
   createDraftRoom,
   isDraftRoom,
@@ -103,7 +102,7 @@ export default class BreakoutRoomsManager {
 
   get currentState() {
     let parentMeeting: DraftMeeting;
-    let meetings: DraftMeeting[] = [];
+    const meetings: DraftMeeting[] = [];
 
     Array.from(this.#meetingParticipantsMap.keys()).forEach((meetingId) => {
       const meeting = this.#allMeetingsMap.get(meetingId);

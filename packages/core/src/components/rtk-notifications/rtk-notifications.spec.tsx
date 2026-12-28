@@ -1,6 +1,6 @@
 import { h } from '@stencil/core';
 import { newSpecPage } from '@stencil/core/testing';
-import { EventEmitter } from 'events';
+import { EventEmitter } from 'node:events';
 import { createDefaultConfig } from '../../lib/default-ui-config';
 import RTKNotificationsAudio from '../../lib/notification';
 import { States } from '../../types/props';

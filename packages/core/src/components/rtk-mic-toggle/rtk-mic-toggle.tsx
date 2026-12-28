@@ -235,9 +235,9 @@ export class RtkMicToggle {
     let tooltipLabel = '';
     let label = '';
     let icon = '';
-    let classList = {};
-    let hasError = this.hasPermissionError();
-    let couldNotStart = this.micPermission === 'COULD_NOT_START';
+    const classList = {};
+    const hasError = this.hasPermissionError();
+    const couldNotStart = this.micPermission === 'COULD_NOT_START';
 
     if (this.audioEnabled && !hasError) {
       label = this.t('mic_on');

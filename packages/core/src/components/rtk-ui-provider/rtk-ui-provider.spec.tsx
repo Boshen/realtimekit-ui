@@ -1,6 +1,6 @@
 import { h } from '@stencil/core';
 import { newSpecPage } from '@stencil/core/testing';
-import { EventEmitter } from 'events';
+import { EventEmitter } from 'node:events';
 import { RtkUiProvider } from './rtk-ui-provider';
 
 function createMeeting(id = 'self-id') {

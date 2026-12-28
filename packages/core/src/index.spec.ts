@@ -1,5 +1,5 @@
-import { readFileSync } from 'fs';
-import { join } from 'path';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const html = readFileSync(join(__dirname, 'index.html'), 'utf8');
 const script = html.match(/<script>\s*([\s\S]*?)\s*<\/script>/i)?.[1];

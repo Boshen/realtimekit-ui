@@ -32,7 +32,7 @@ export function isAudioFileUrl(url: unknown): url is string {
   try {
     // no base URL: a relative path is not a valid URL here
     parsedUrl = new URL(url);
-  } catch (error) {
+  } catch {
     return false;
   }
 

@@ -17,7 +17,7 @@ export const parseMessageForTarget = (message) => {
         message: m,
       };
     }
-  } catch (error) {
+  } catch {
     parsedMessage = message;
   }
   return parsedMessage as Message;
@@ -155,7 +155,7 @@ export const italicsPattern = /^_([^_\s]+)_/;
 export const strikethroughPattern = /^~([^~\s]+)~/;
 // Source: https://stackoverflow.com/a/8234912/2013580
 export const linkPattern =
-  /https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_\+.,~#?&//=]*)/;
+  /https?:\/\/(www\.)?[-a-zA-Z0-9@:%._+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_+.,~#?&//=]*)/;
 export const replyBlockPattern = /<blockquote>[.\s\S]*<\/blockquote>\n\n/m;
 
 export function extractReplyBlock(message: string, excludeTags = false) {

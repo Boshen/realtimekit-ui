@@ -18,7 +18,7 @@ export const computeSelectors = ({
   states = {},
   config = {},
 }: ComputeSelectorsParameters): string[] => {
-  let selectors: string[] = [];
+  const selectors: string[] = [];
 
   const data = config?.root[element];
 
@@ -35,7 +35,7 @@ export const computeSelectors = ({
     // check if the data variable is an object, strictly and not an array or just null
     const { state, states: elementStates } = data;
 
-    let selector = element;
+    const selector = element;
     let activeStates: string[] = [];
 
     if (Array.isArray(elementStates)) {
