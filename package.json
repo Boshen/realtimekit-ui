@@ -6,16 +6,18 @@
   ],
   "scripts": {
     "postinstall": "patch-package",
-    "prepare": "is-ci || husky install",
+    "prepare": "is-ci || vp config --no-agent",
     "start": "npm start -w @cloudflare/realtimekit-ui",
     "dev": "npm start",
-    "lint": "npm run lint --workspaces --if-present",
+    "check": "vp check && vp run @cloudflare/realtimekit-ui#lint:stencil",
+    "check:fix": "vp check --fix && vp run @cloudflare/realtimekit-ui#lint:stencil --fix && vp fmt",
+    "lint": "vp run -r lint",
     "lint:fix": "npm run lint:fix --workspaces --if-present",
     "build": "npm run build --workspaces --if-present",
     "test": "npm t --workspaces --if-present && npm run test:scripts",
     "test:scripts": "node --test scripts/*.test.js",
-    "format": "oxfmt '**/src/**/*.{ts,tsx,js,css,html,json}'",
-    "format:check": "oxfmt --check '**/src/**/*.{ts,tsx,js,css,html,json}'",
+    "format": "vp fmt",
+    "format:check": "vp fmt --check",
     "fastdev": "./fastdev ../web-core",
     "docs:generate": "bash scripts/docs.sh all",
     "docs:core": "bash scripts/docs.sh core",
@@ -23,6 +25,7 @@
     "docs:angular": "bash scripts/docs.sh angular"
   },
   "devDependencies": {
+    "@cloudflare/oxlint-config": "0.4.0",
     "@commitlint/cli": "^16.2.3",
     "@commitlint/config-conventional": "^16.2.1",
     "@semantic-release/changelog": "^6.0.1",
@@ -34,16 +37,18 @@
     "@types/node": "^22.10.10",
     "commitizen": "^4.2.4",
     "cz-conventional-changelog": "^3.3.0",
-    "husky": "^7.0.0",
     "is-ci": "^3.0.1",
-    "oxfmt": "0.84.0",
     "patch-package": "8.0.1",
     "semantic-release": "^19.0.2",
     "semantic-release-monorepo": "^7.0.5",
     "typedoc": "^0.28.15",
     "typedoc-plugin-markdown": "^4.9.0",
     "typescript": "^5.7.3",
+    "vite-plus": "1.12.0",
     "is-builtin-module": "^3.1.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
   },
   "commitlint": {
     "extends": [

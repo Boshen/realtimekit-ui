@@ -22,8 +22,8 @@ jobs:
       - name: Install dependencies
         run: npm install --no-fund --no-audit
 
-      - name: Run lint
-        run: npm run lint
+      - name: Run checks
+        run: npm run check
 
   build:
     runs-on: ubuntu-latest

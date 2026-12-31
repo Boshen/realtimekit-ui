@@ -80,9 +80,9 @@ realtimekit-ui/
 
 **Branching:** PRs always target `staging` (NOT `main`). `staging` → pre-release publish. `main` → production release.
 
-**Commits:** Conventional Commits enforced by commitlint + Commitizen. `feat:` bumps MINOR, `fix:` bumps PATCH. Pre-commit hook auto-runs `lint:fix`.
+**Commits:** Conventional Commits enforced by commitlint + Commitizen. `feat:` bumps MINOR, `fix:` bumps PATCH. The Git hooks are in `.vite-hooks/`. The pre-commit hook auto-runs `lint:fix`.
 
-**Code style:** `singleQuote: true`, `printWidth: 100`, `tabWidth: 2`, `trailingComma: 'es5'`. Tailwind class order auto-sorted by Oxfmt (`.oxfmtrc.json`).
+**Code style:** `singleQuote: true`, `printWidth: 100`, `tabWidth: 2`, `trailingComma: 'es5'`. Tailwind class order auto-sorted by Oxfmt (`fmt` in `vite.config.ts`).
 
 ## ANTI-PATTERNS (THIS PROJECT)
 
@@ -110,7 +110,9 @@ npm install               # Install all workspaces
 npm run dev               # Dev server (core package only)
 npm run build             # Build all packages
 npm test                  # Stencil spec + e2e tests
-npm run lint              # Lint and check formatting (Oxlint, ESLint for some Stencil rules, Oxfmt)
+npm run check             # Lint, types and formatting (`vp check`), then ESLint for some Stencil rules
+npm run check:fix         # The same, with fixes
+npm run lint              # The same checks, only for packages/core
 npm run lint:fix          # Lint + auto-fix + format
 npm run docs:generate     # Generate TypeDoc API reference markdown
 ```
