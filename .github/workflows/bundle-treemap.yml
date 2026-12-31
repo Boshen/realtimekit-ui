@@ -20,13 +20,16 @@ jobs:
           # Without `ref`, checkout takes the pull request itself, and the comment compares the PR with the PR.
           ref: ${{ github.event.pull_request.base.sha }}
 
-      - uses: actions/setup-node@v6
+      - name: Set up Vite+
+        uses: voidzero-dev/setup-vp@4cbb64a53e7dfdd97c7d96a8ba859a70b38ed060 # v1.23.3
         with:
-          node-version: 24
-          registry-url: https://registry.npmjs.org/
+          # The base branch may be older than the move to Vite+ and not name a version.
+          version: '1.12.0'
+          node-version: '24'
+          run-install: false
 
       - name: Install dependencies
-        run: npm install --no-fund --no-audit
+        run: vp install --frozen-lockfile
 
       - name: Build and measure
         # A base branch that has the treemap script also measures the sections of loader.js.
@@ -58,13 +61,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - uses: actions/setup-node@v6
+      - name: Set up Vite+
+        uses: voidzero-dev/setup-vp@4cbb64a53e7dfdd97c7d96a8ba859a70b38ed060 # v1.23.3
         with:
-          node-version: 24
-          registry-url: https://registry.npmjs.org/
+          node-version: '24'
+          run-install: false
 
       - name: Install dependencies
-        run: npm install --no-fund --no-audit
+        run: vp install --frozen-lockfile
 
       - name: Download base sizes
         uses: actions/download-artifact@v4
@@ -75,7 +79,7 @@ jobs:
       - name: Draw the treemap
         # Builds the core package with source maps, only in this job. The script then writes the
         # picture and the size table for the comment into packages/core/tmp.
-        run: npm run bundle-treemap -w packages/core -- --base ../../base-measure
+        run: vp run @cloudflare/realtimekit-ui#bundle-treemap --base ../../base-measure
 
       - name: Turn the treemap into a PNG
         id: png
