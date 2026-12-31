@@ -9,6 +9,8 @@ const shared = {
   // The core package already ships this syntax.
   target: 'es2018',
   platform: 'browser' as const,
+  // Browser builds replace NODE_ENV. Keep it, so that apps decide about warnings.
+  define: { 'process.env.NODE_ENV': 'process.env.NODE_ENV' },
   deps: { neverBundle: true as const },
   outExtensions: () => ({ js: '.js', dts: '.d.ts' }),
 };
