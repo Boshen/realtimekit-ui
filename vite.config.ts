@@ -1,8 +1,8 @@
 import cloudflare from '@cloudflare/oxlint-config/vite-plus';
 import { defineConfig } from 'vite-plus';
 
-// Vite+ only runs the static checks and the Git hooks here. Stencil, `tsc` and `ng-packagr` build
-// and test the packages.
+// This file configures the static checks. Stencil builds and tests the core package, `vp pack` builds
+// the React wrapper (`packages/react-library/vite.config.ts`), and `ng-packagr` the Angular wrapper.
 export default defineConfig({
   fmt: {
     printWidth: 100,

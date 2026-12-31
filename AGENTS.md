@@ -17,7 +17,7 @@ During development work (code, tests, or docs), read the relevant skills in `.ag
 ```
 realtimekit-ui/
 ├── packages/core/            # Source of truth — 136 Stencil Web Components
-├── packages/react-library/   # Auto-generated React proxies (@stencil/react-output-target)
+├── packages/react-library/   # Auto-generated React proxies (@stencil/react-output-target), built with `vp pack`
 ├── packages/angular-library/ # Auto-generated Angular directives (@stencil/angular-output-target)
 ├── packages/vue-library/     # Deprecated — not supported
 ├── scripts/                  # Docs generation + emoji processing
