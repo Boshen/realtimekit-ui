@@ -25,9 +25,9 @@
     }
   },
   "scripts": {
-    "build": "npm run clean && npm run compile",
+    "build": "vp run clean && vp run compile",
     "clean": "rm -rf dist",
-    "compile": "npm run tsc && tsc -p tsconfig.es.json",
+    "compile": "vp run tsc && tsc -p tsconfig.es.json",
     "tsc": "tsc -p tsconfig.json",
     "rollup": "rollup -c",
     "lint": "echo \"No lint script\"",

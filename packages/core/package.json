@@ -36,7 +36,7 @@
   },
   "scripts": {
     "build": "stencil build && rollup --config rollup.config.mjs",
-    "bundle-treemap": "ANALYZE_BUNDLE=1 npm run build && node scripts/draw-loader-bundle-treemap.mjs",
+    "bundle-treemap": "ANALYZE_BUNDLE=1 vp run build && node scripts/draw-loader-bundle-treemap.mjs",
     "start": "stencil build --dev --watch --serve",
     "test": "stencil test --spec --e2e",
     "test:spec": "stencil test --spec --watchAll",

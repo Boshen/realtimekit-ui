@@ -108,7 +108,7 @@ realtimekit-ui/
 ```bash
 npm install               # Install all workspaces
 npm run dev               # Dev server (core package only)
-npm run build             # Build all packages
+npm run build             # Build all packages: core first, then the React and Angular wrappers
 npm test                  # Stencil spec + e2e tests
 npm run check             # Lint, types and formatting (`vp check`), then ESLint for some Stencil rules
 npm run check:fix         # The same, with fixes
