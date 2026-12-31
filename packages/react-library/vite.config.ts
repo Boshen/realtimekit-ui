@@ -17,7 +17,8 @@ const shared = {
 
 export default defineConfig({
   pack: [
-    { ...shared, format: 'cjs', outDir: 'dist' },
+    // `tsc` also set `__esModule`.
+    { ...shared, format: 'cjs', outDir: 'dist', outputOptions: { esModule: true } },
     { ...shared, format: 'esm', outDir: 'dist/es' },
   ],
   run: {
