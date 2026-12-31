@@ -110,7 +110,7 @@ npm install               # Install all workspaces
 npm run dev               # Dev server (core package only)
 npm run build             # Build all packages
 npm test                  # Stencil spec + e2e tests
-npm run lint              # Lint and check formatting (Oxlint, Oxfmt)
+npm run lint              # Lint and check formatting (Oxlint, ESLint for some Stencil rules, Oxfmt)
 npm run lint:fix          # Lint + auto-fix + format
 npm run docs:generate     # Generate TypeDoc API reference markdown
 ```

@@ -18,7 +18,8 @@ export default defineConfig({
   // Types are checked by the Stencil build, with the TypeScript version of Stencil.
   options: { typeAware: true, typeCheck: false },
   rules: {
-    // Rules this project already enforced.
+    // Rules this project already enforced. `.eslintrc.json` has the other Stencil rules: they need
+    // the TypeScript parser services, which Oxlint does not give to plugins.
     'eslint/no-console': 'warn',
     'react-js/jsx-no-bind': [
       'error',

@@ -59,8 +59,8 @@ All CSS variables use `--rtk-` prefix (configurable via `tokenPrefix`).
 npm run build    # Stencil build (generates React + Angular wrappers as side effect)
 npm run dev      # stencil build --dev --watch + www server
 npm test         # stencil test --spec --e2e
-npm run lint     # oxlint + oxfmt --check
-npm run lint:fix # oxlint --fix + oxfmt
+npm run lint     # oxlint + eslint (Stencil rules that need type information) + oxfmt --check
+npm run lint:fix # the same, with fixes
 npm run bundle-treemap -w packages/core # run from the repo root: picture of what fills dist/esm/loader.js
 ```
 
