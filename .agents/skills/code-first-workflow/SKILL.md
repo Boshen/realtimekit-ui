@@ -35,7 +35,7 @@ Follow the steps in order. Do not skip the Gate.
    - Otherwise continue.
 3. **Write the approved code.** Only code. Load `strict-naming` for every new name. Follow `no-guessing`: use only functions, APIs, and options that you have seen in this session. If you cannot find or reach one, say so. Do not write code that only looks right.
 4. **Check the code.** Run the fast checks before the Gate. This step is required.
-   - Run the linter (for example `npm run lint` or `oxlint`). Fix every error in the files you changed. Run it again until those files are clean.
+   - Run the linter (for example `npm run lint` or `vp lint`). Fix every error in the files you changed. Run it again until those files are clean.
    - Run a type check only if the repo has a separate, non-build command for it. Do not run a build or generator as a substitute.
    - You may run existing tests to see what your change breaks. Do not edit them.
    - Put each command and its real result in the Gate report. Do not reach the Gate with a lint error in your own change.
